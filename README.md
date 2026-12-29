@@ -151,6 +151,12 @@ Type: text/markdown
 
 AI clients that support MCP resources can fetch it via `resources/read`. The same file is also served over HTTPS at `/skill.md` on the proxy host, and viewable directly on GitHub at [public/skill.md](public/skill.md).
 
+## Agent skill
+
+A free, ready-to-use skill lives in [skills/github-proxy](skills/github-proxy/SKILL.md). It teaches an AI agent when to use `apply_patch`, how to prepare the patch, and how to handle each outcome. It uses the `SKILL.md` format, supported by Claude Code and other agents.
+
+To install it in Claude Code, copy the `skills/github-proxy` folder into `~/.claude/skills/` (all projects) or `.claude/skills/` (single project). The MCP server must be connected as described above.
+
 ## Security
 
 - **Generate a fine-grained PAT with minimal scope**: `Contents: Read & Write` on the single target repo. Never use a classic PAT with org-wide access.
